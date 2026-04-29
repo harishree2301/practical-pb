@@ -1,0 +1,17 @@
+In this project, we first created and structured the dataset in SQL by designing 
+a table and inserting sales transaction data. Using SQL queries, we performed data analysis to 
+extract meaningful insights such as monthly sales trends, cancellation and return percentages by 
+region, revenue loss from cancelled and returned orders, average order value by category, top-performing
+ sales agents, and customers with frequent returns. These queries helped in identifying key problem areas
+  and performance patterns in the dataset.
+
+After completing the SQL analysis, the dataset was connected to Power BI to build an interactive dashboard.
+ Data was cleaned and formatted properly, and calculated measures (KPIs) such as total completed sales, cancellation 
+ rate, return rate, average order value, and revenue lost were created using DAX. Various visualizations like a heatmap 
+ (region vs category), stacked bar chart (order status by region), and line chart (monthly sales trend) were developed
+  to clearly represent the data.
+
+Finally, KPI cards and slicers were added to make the dashboard interactive and easy to understand. Filters for region,
+ category, and sales agent allow dynamic analysis, helping users explore the data efficiently. This combination of SQL 
+ analysis and Power BI visualization provided a complete view of business performance, enabling better decision-making 
+ and identification of sales bottlenecks.
